@@ -1,0 +1,19 @@
+{
+  "name": "pnw-hiking-openworld",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "three": "^0.181.1",
+    "vite": "^7.2.2"
+  }
+}
